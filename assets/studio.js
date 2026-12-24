@@ -195,6 +195,17 @@
     nx.addEventListener('click',function(){tr.scrollBy({left:tr.clientWidth*.85,behavior:reduce?'auto':'smooth'})});
     tr.addEventListener('scroll',upd,{passive:true}); addEventListener('resize',upd); upd();
   });
+
+  /* category buttons: show one kind of work at a time */
+  var cats=$$('.cat'), catRows=$$('.nf-row[data-cat]');
+  function pickCat(c,scroll){
+    cats.forEach(function(b){var on=b.dataset.cat===c;b.classList.toggle('is-on',on);b.setAttribute('aria-pressed',on)});
+    catRows.forEach(function(r){var show=c==='all'||r.dataset.cat===c;r.hidden=!show;if(show)r.classList.add('in')});
+    $$('.row-wrap').forEach(function(w){var tr=w.querySelector('.row-track');tr.dispatchEvent(new Event('scroll'))});
+    if(scroll){var bar=$('.cat-bar');if(bar)window.scrollTo({top:bar.getBoundingClientRect().top+scrollY-70,behavior:reduce?'auto':'smooth'})}
+  }
+  cats.forEach(function(b){b.addEventListener('click',function(){pickCat(b.dataset.cat,true)})});
+  $$('[data-go]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var m=$('.nav-menu.open, .nav.open');pickCat(a.dataset.go,true)})});
   /* hero reel: crossfade stills from the three shows */
   $$('.reel img').forEach(function(im){im.addEventListener('error',function(){var f=im.dataset.fallback;if(f&&im.src!==f)im.src=f})});
   var slides=$$('.reel-slide'), rl=document.querySelector('#reel-label b'), ri=0;

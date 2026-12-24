@@ -29,9 +29,10 @@
     <a class="logo" href="#top" aria-label="Amy Sullivan, home"><span class="logo-mark">A</span><span class="logo-word">Amy Sullivan</span></a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span class="sr">Menu</span></button>
     <nav id="nav-links" class="nav-links" aria-label="Primary">
-      <a href="#watch">Watch</a>
-      <a href="#play">Play</a>
-      <a href="#casefiles">AI workflows</a>
+      <a href="#watch" data-go="videos">Videos</a>
+      <a href="#watch" data-go="games">Games</a>
+      <a href="#watch" data-go="learning">Learning</a>
+      <a href="#watch" data-go="workflows">AI workflows</a>
       <a href="#specialties">Services</a>
       <a href="#about">About</a>
       <a href="#contact" class="btn btn-sm btn-sun magnetic">Let's talk</a>
@@ -58,8 +59,16 @@
 </section>
 
 <!-- ===== ROWS ===== -->
-<section class="nf-rows" id="watch" aria-label="Watch and play">
-  <div class="nf-row" id="row-wiz" data-reveal>
+<section class="nf-rows" id="watch" aria-label="Browse my work">
+  <nav class="cat-bar" aria-label="Pick what to see">
+    <span class="cat-k">Browse</span>
+    <button class="cat is-on" data-cat="all" aria-pressed="true">Everything</button>
+    <button class="cat" data-cat="videos" aria-pressed="false" style="--c:var(--pink)"><span class="cat-i" aria-hidden="true">&#9654;</span>Videos</button>
+    <button class="cat" data-cat="games" aria-pressed="false" style="--c:var(--sun)"><span class="cat-i" aria-hidden="true">&#9679;</span>Games</button>
+    <button class="cat" data-cat="learning" aria-pressed="false" style="--c:var(--mint)"><span class="cat-i" aria-hidden="true">&#9650;</span>Learning</button>
+    <button class="cat" data-cat="workflows" aria-pressed="false" style="--c:var(--sky)"><span class="cat-i" aria-hidden="true">&#9670;</span>AI workflows</button>
+  </nav>
+  <div class="nf-row" id="row-wiz" data-cat="videos" data-reveal>
     <h3 class="row-title">Wizlings on Ami Studios TV <a class="row-link" href="https://www.youtube.com/@AmiStudiosTV" target="_blank" rel="noopener">Channel &rsaquo;</a></h3>
     <div class="row-wrap">
       <button class="row-btn prev" aria-label="Scroll Wizlings on Ami Studios TV left" hidden>&lsaquo;</button>
@@ -67,7 +76,7 @@
       <button class="row-btn next" aria-label="Scroll Wizlings on Ami Studios TV right">&rsaquo;</button>
     </div>
   </div>
-  <div class="nf-row" id="row-clone" data-reveal>
+  <div class="nf-row" id="row-clone" data-cat="videos" data-reveal>
     <h3 class="row-title">Clone Amy and AI comedy <a class="row-link" href="https://www.youtube.com/@EmergentContent" target="_blank" rel="noopener">Emergent Content &rsaquo;</a></h3>
     <div class="row-wrap">
       <button class="row-btn prev" aria-label="Scroll Clone Amy and AI comedy left" hidden>&lsaquo;</button>
@@ -75,7 +84,7 @@
       <button class="row-btn next" aria-label="Scroll Clone Amy and AI comedy right">&rsaquo;</button>
     </div>
   </div>
-  <div class="nf-row" id="row-fla" data-reveal>
+  <div class="nf-row" id="row-fla" data-cat="videos" data-reveal>
     <h3 class="row-title">Flavorific food shorts <a class="row-link" href="https://www.youtube.com/@Flavorific" target="_blank" rel="noopener">Channel &rsaquo;</a></h3>
     <div class="row-wrap">
       <button class="row-btn prev" aria-label="Scroll Flavorific food shorts left" hidden>&lsaquo;</button>
@@ -83,16 +92,24 @@
       <button class="row-btn next" aria-label="Scroll Flavorific food shorts right">&rsaquo;</button>
     </div>
   </div>
-  <div class="nf-row" id="row-games" data-reveal>
-    <h3 class="row-title">Games and learning</h3>
+  <div class="nf-row" id="row-games" data-cat="games" data-reveal>
+    <h3 class="row-title">Games <a class="row-link" href="#play">Play them here &rsaquo;</a></h3>
     <div class="row-wrap">
-      <button class="row-btn prev" aria-label="Scroll Games and learning left" hidden>&lsaquo;</button>
-      <div class="row-track"><a class="nf nf-link " href="https://stackadoo.com" target="_blank" rel="noopener"><img src="assets/studio/stackadoo-poster.webp" alt="" loading="lazy"><span class="nf-chip">Play now</span><span class="yt-t"><small>K–5 math game · live on Google Play</small>Stackadoo</span></a><a class="nf nf-link nf-soon" href="#stackapets"><img src="assets/studio/hero-unicorn.webp" alt="" loading="lazy"><span class="nf-chip">Coming soon</span><span class="yt-t"><small>Design a pet, grow it with math</small>Stackapets</span></a><a class="nf nf-link " href="https://robotics-mission-lab-amy.luvbuniz.chatgpt.site/" target="_blank" rel="noopener"><img src="assets/shipped/robot-mission-lab.jpg" alt="" loading="lazy"><span class="nf-chip">Try it</span><span class="yt-t"><small>Robotics course · grades 6–8</small>Robot Mission Lab</span></a><a class="nf nf-link " href="https://jack-hawthorne-game.vercel.app/" target="_blank" rel="noopener"><img src="assets/shipped/jack-hawthorne.jpg" alt="" loading="lazy"><span class="nf-chip">Play</span><span class="yt-t"><small>Victorian history adventure</small>Jack Hawthorne's Empire Explorer</span></a><a class="nf nf-link " href="https://luvbuniz.github.io/literature-curriculum/" target="_blank" rel="noopener"><img src="assets/shipped/curriculum.jpg" alt="" loading="lazy"><span class="yt-t"><small>Focus texts, lessons and activities</small>Literature curriculum</span></a><a class="nf nf-link " href="downloads/cinematic-iphone-photography-deck.pdf"><img src="assets/shipped/cinematic/slide-01.jpg" alt="" loading="lazy"><span class="yt-t"><small>Lesson deck · grades 8–12</small>Cinematic iPhone Photography</span></a></div>
-      <button class="row-btn next" aria-label="Scroll Games and learning right">&rsaquo;</button>
+      <button class="row-btn prev" aria-label="Scroll Games left" hidden>&lsaquo;</button>
+      <div class="row-track"><a class="nf nf-link " href="https://stackadoo.com" target="_blank" rel="noopener"><img src="assets/studio/stackadoo-poster.webp" alt="" loading="lazy"><span class="nf-chip">Play now</span><span class="yt-t"><small>K–5 math game · live on Google Play</small>Stackadoo</span></a><a class="nf nf-link nf-soon" href="#stackapets"><img src="assets/studio/hero-unicorn.webp" alt="" loading="lazy"><span class="nf-chip">Coming soon</span><span class="yt-t"><small>Design a pet, grow it with math</small>Stackapets</span></a><a class="nf nf-link " href="https://jack-hawthorne-game.vercel.app/" target="_blank" rel="noopener"><img src="assets/shipped/jack-hawthorne.jpg" alt="" loading="lazy"><span class="nf-chip">Play</span><span class="yt-t"><small>Victorian history adventure</small>Jack Hawthorne's Empire Explorer</span></a><a class="nf nf-link " href="workflows/kids-voice-games.html"><img src="workflows/img/moon-eye-night.jpg" alt="" loading="lazy"><span class="yt-t"><small>Kids described them, AI built them</small>Moon Eye + SkyWheels</span></a><a class="nf nf-card" href="https://luvbuniz.github.io/amy-portfolio/Literature_Showdown_Trivia.html" target="_blank" rel="noopener" style="--c:var(--pink)"><span class="nf-card-k">Classroom game</span><span class="nf-card-t">Literature Showdown</span><span class="nf-card-go">Play it &rarr;</span></a></div>
+      <button class="row-btn next" aria-label="Scroll Games right">&rsaquo;</button>
     </div>
   </div>
-  <div class="nf-row row-cards" id="row-agents" data-reveal>
-    <h3 class="row-title">Agent workflows <a class="row-link" href="workflows/" target="_blank" rel="noopener">All workflows &rsaquo;</a></h3>
+  <div class="nf-row" id="row-learn" data-cat="learning" data-reveal>
+    <h3 class="row-title">Learning and courses <a class="row-link" href="#play">More schooling &rsaquo;</a></h3>
+    <div class="row-wrap">
+      <button class="row-btn prev" aria-label="Scroll Learning and courses left" hidden>&lsaquo;</button>
+      <div class="row-track"><a class="nf nf-link " href="https://robotics-mission-lab-amy.luvbuniz.chatgpt.site/" target="_blank" rel="noopener"><img src="assets/shipped/robot-mission-lab.jpg" alt="" loading="lazy"><span class="nf-chip">Try it</span><span class="yt-t"><small>Robotics course · grades 6–8</small>Robot Mission Lab</span></a><a class="nf nf-link " href="https://luvbuniz.github.io/literature-curriculum/" target="_blank" rel="noopener"><img src="assets/shipped/curriculum.jpg" alt="" loading="lazy"><span class="yt-t"><small>Focus texts, lessons and activities</small>Literature curriculum</span></a><a class="nf nf-link " href="downloads/cinematic-iphone-photography-deck.pdf"><img src="assets/shipped/cinematic/slide-01.jpg" alt="" loading="lazy"><span class="yt-t"><small>Lesson deck · grades 8–12</small>Cinematic iPhone Photography</span></a><a class="nf nf-card" href="https://luvbuniz.github.io/earth/" target="_blank" rel="noopener" style="--c:var(--sky)"><span class="nf-card-k">Geography</span><span class="nf-card-t">Explore Earth in 3D</span><span class="nf-card-go">Explore &rarr;</span></a><a class="nf nf-card" href="#casefiles" style="--c:var(--sun)"><span class="nf-card-k">Three programs</span><span class="nf-card-t">78 weeks of K–8 curriculum</span><span class="nf-card-go">How I build them &rarr;</span></a><a class="nf nf-card" href="https://luvbuniz.github.io/amy-portfolio/" target="_blank" rel="noopener" style="--c:var(--mint)"><span class="nf-card-k">Portfolio</span><span class="nf-card-t">Full EdTech portfolio</span><span class="nf-card-go">See it all &rarr;</span></a></div>
+      <button class="row-btn next" aria-label="Scroll Learning and courses right">&rsaquo;</button>
+    </div>
+  </div>
+  <div class="nf-row row-cards" id="row-agents" data-cat="workflows" data-reveal>
+    <h3 class="row-title">Agent workflows <a class="row-link" href="#casefiles">How I work &rsaquo;</a></h3>
     <div class="row-wrap">
       <button class="row-btn prev" aria-label="Scroll Agent workflows left" hidden>&lsaquo;</button>
       <div class="row-track"><a class="nf nf-card" href="workflows/ai-agent-team.html" style="--c:var(--sky)"><span class="nf-card-k">Agent team</span><span class="nf-card-t">7 specialist agents and an organizer</span><span class="nf-card-go">Open the case &rarr;</span></a><a class="nf nf-card" href="workflows/pip-ai-qa.html" style="--c:var(--mint)"><span class="nf-card-k">AI QA</span><span class="nf-card-t">17 findings in one playtest</span><span class="nf-card-go">Open the case &rarr;</span></a><a class="nf nf-card" href="workflows/google-play-closed-testing.html" style="--c:var(--sun)"><span class="nf-card-k">Launch ops</span><span class="nf-card-t">From 1 tester to Play production</span><span class="nf-card-go">Open the case &rarr;</span></a><a class="nf nf-card" href="work/hermes-pipeline.html" style="--c:var(--tang)"><span class="nf-card-k">Pipeline</span><span class="nf-card-t">Multi-model pipeline, 100% human-approved</span><span class="nf-card-go">Open the case &rarr;</span></a><a class="nf nf-card" href="work/model-benchmarking.html" style="--c:var(--pink)"><span class="nf-card-k">Evaluation</span><span class="nf-card-t">Model benchmarking</span><span class="nf-card-go">Open the case &rarr;</span></a><a class="nf nf-card" href="workflows/inbox-triage-agent.html" style="--c:var(--sky)"><span class="nf-card-k">Email ops</span><span class="nf-card-t">Several inboxes, one digest</span><span class="nf-card-go">Open the case &rarr;</span></a><a class="nf nf-card" href="workflows/job-gig-scout-agent.html" style="--c:var(--sun)"><span class="nf-card-k">Lead scouting</span><span class="nf-card-t">A short list, with reasons</span><span class="nf-card-go">Open the case &rarr;</span></a><a class="nf nf-card" href="workflows/ai-social-media-system.html" style="--c:var(--pink)"><span class="nf-card-k">Content ops</span><span class="nf-card-t">AI social media system</span><span class="nf-card-go">Open the case &rarr;</span></a><a class="nf nf-card" href="workflows/kids-voice-games.html" style="--c:var(--mint)"><span class="nf-card-k">Voice games</span><span class="nf-card-t">Kids describe a game, AI builds it</span><span class="nf-card-go">Open the case &rarr;</span></a></div>
