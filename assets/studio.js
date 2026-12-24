@@ -182,4 +182,25 @@
     jobBtns.forEach(function(x){var on=x===b;x.classList.toggle('is-on',on);x.setAttribute('aria-selected',on)}); renderJob(+b.dataset.job);
   })});
   if(lane) renderJob(0);
+  /* hero reel: crossfade stills from the three shows */
+  $$('.reel img').forEach(function(im){im.addEventListener('error',function(){var f=im.dataset.fallback;if(f&&im.src!==f)im.src=f})});
+  var slides=$$('.reel-slide'), rl=document.querySelector('#reel-label b'), ri=0;
+  if(slides.length>1&&!reduce){
+    setInterval(function(){
+      if(document.hidden)return;
+      slides[ri].classList.remove('is-on'); ri=(ri+1)%slides.length; slides[ri].classList.add('is-on');
+      if(rl) rl.textContent=slides[ri].dataset.show;
+    },5000);
+  }
+
+  /* contact form: compose an email in the visitor's own mail app */
+  var cf=document.getElementById('cform');
+  if(cf){cf.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=cf.elements.name, m=cf.elements.msg, k=cf.elements.kind.value, ok=true;
+    [n,m].forEach(function(el){var bad=!el.value.trim();el.classList.toggle('err',bad);if(bad&&ok){el.focus();ok=false}});
+    if(!ok)return;
+    var body='Hi Amy,\n\n'+m.value.trim()+'\n\n'+n.value.trim();
+    location.href='mailto:amy@amysullivan.net?subject='+encodeURIComponent('Project idea: '+k)+'&body='+encodeURIComponent(body);
+  })}
 })();

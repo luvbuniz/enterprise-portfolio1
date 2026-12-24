@@ -29,8 +29,8 @@
     <a class="logo" href="#top" aria-label="Amy Sullivan, home"><span class="logo-mark">A</span><span class="logo-word">Amy Sullivan</span></a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span class="sr">Menu</span></button>
     <nav id="nav-links" class="nav-links" aria-label="Primary">
-      <a href="#watch">Watch</a>
       <a href="#play">Play</a>
+      <a href="#watch">Watch</a>
       <a href="#casefiles">AI workflows</a>
       <a href="#specialties">Services</a>
       <a href="#about">About</a>
@@ -43,6 +43,8 @@
 
 <!-- ===== HERO ===== -->
 <section class="hero">
+  <div class="reel" id="reel" aria-hidden="true"><div class="reel-slide is-on" data-show="Clone Amy"><img src="https://img.youtube.com/vi/f2oUEPLnsR0/maxresdefault.jpg" data-fallback="https://img.youtube.com/vi/f2oUEPLnsR0/hqdefault.jpg" alt="" ></div><div class="reel-slide" data-show="Wizlings"><img src="https://img.youtube.com/vi/b8hjEADuOR8/maxresdefault.jpg" data-fallback="https://img.youtube.com/vi/b8hjEADuOR8/hqdefault.jpg" alt="" loading="lazy"></div><div class="reel-slide" data-show="Flavorific"><img src="https://img.youtube.com/vi/bhblc2-KkQg/hqdefault.jpg" data-fallback="https://img.youtube.com/vi/bhblc2-KkQg/hqdefault.jpg" alt="" loading="lazy"></div><div class="reel-slide" data-show="Clone Amy"><img src="https://img.youtube.com/vi/zQFe5K5DVlo/maxresdefault.jpg" data-fallback="https://img.youtube.com/vi/zQFe5K5DVlo/hqdefault.jpg" alt="" loading="lazy"></div><div class="reel-slide" data-show="Wizlings"><img src="https://img.youtube.com/vi/vBixRPhn4Ww/maxresdefault.jpg" data-fallback="https://img.youtube.com/vi/vBixRPhn4Ww/hqdefault.jpg" alt="" loading="lazy"></div><div class="reel-slide" data-show="Wizlings"><img src="https://img.youtube.com/vi/H9bJ2szHBAI/maxresdefault.jpg" data-fallback="https://img.youtube.com/vi/H9bJ2szHBAI/hqdefault.jpg" alt="" loading="lazy"></div></div>
+  <p class="reel-label" id="reel-label" aria-hidden="true"><span class="rec"></span>Now showing: <b>Clone Amy</b></p>
   <div class="blob b1" aria-hidden="true"></div>
   <div class="blob b2" aria-hidden="true"></div>
   <div class="blob b3" aria-hidden="true"></div>
@@ -52,10 +54,10 @@
       <h1 class="hero-h">I make
         <span class="rotator" aria-live="polite">
           <span class="rot-word is-on" data-c="tang">cartoons.</span>
-          <span class="rot-word" data-c="sun">learning games.</span>
+          <span class="rot-word" data-c="sun">games.</span>
           <span class="rot-word" data-c="mint">websites.</span>
           <span class="rot-word" data-c="sky">AI comedy.</span>
-          <span class="rot-word" data-c="pink">AI agents work.</span>
+          <span class="rot-word" data-c="pink">agent teams.</span>
         </span>
       </h1>
       <p class="hero-sub">I'm Amy Sullivan. I write, animate, build and ship, from a kids' cartoon series to a Teacher Approved math game, by directing a team of AI models with a human check at every step.</p>
@@ -100,19 +102,171 @@
   </div>
 </div>
 
-<!-- ===== STATS ===== -->
-<section class="stats wrap" aria-label="By the numbers">
-  <div class="stat" data-reveal><b data-count="75" data-suffix="+">75+</b><span>videos across my three YouTube channels</span></div>
-  <div class="stat" data-reveal><b data-count="12">12</b><span>Wizlings episodes out, from 22 original stories</span></div>
-  <div class="stat" data-reveal><b class="stat-word">Teacher<br>Approved</b><span>Stackadoo's badge on Google Play</span></div>
-  <div class="stat" data-reveal><b data-count="78">78</b><span>weeks of curriculum written and delivered</span></div>
+<!-- ===== CASE STUDIES ===== -->
+<section class="cs-strip wrap" aria-label="Three case studies">
+  <a class="cs" href="#casefiles" data-reveal style="--c:var(--sky)">
+    <span class="cb-n">Case study 1</span>
+    <h2>My AI agent team</h2>
+    <div class="dg-hub" aria-label="Amy assigns a job, Riley routes it to specialist agents, and the result comes back to Amy for approval">
+      <div class="hub-top"><div class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><span class="fl">Amy assigns</span></div></div>
+      <div class="hub-mid"><div class="fn big"><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="4" cy="5" r="2"/><circle cx="20" cy="5" r="2"/><circle cx="4" cy="19" r="2"/><circle cx="20" cy="19" r="2"/><path d="M6 6.5l4 3.5M18 6.5l-4 3.5M6 17.5l4-3.5M18 17.5l-4-3.5"/></svg></span><span class="fl">Riley routes</span></div></div>
+      <ul class="hub-spokes"><li class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="13" rx="5"/><path d="M12 7V4M9 4l1.5 2M15 4l-1.5 2M3 11h4M17 11h4M3 17h4M17 17h4"/></svg></span><span class="fl">Pip · QA</span></li><li class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><span class="fl">Cobble · code</span></li><li class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span class="fl">Ivy · inbox</span></li><li class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span><span class="fl">Quinn · gigs</span></li></ul>
+      <div class="hub-back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Back to Amy to approve</span></div>
+    </div>
+    <ul class="cb-figs"><li><b>7+1</b>agents and a hub</li><li><b>100%</b>human-approved</li></ul>
+    <span class="cb-go">See how it works &rarr;</span>
+  </a>
+  <a class="cs" href="#watch" data-reveal style="--c:var(--tang)">
+    <span class="cb-n">Case study 2</span>
+    <h2>AI video, start to finish</h2>
+    <ol class="dg-flow" aria-label="Video pipeline: story, script, visuals, voices, edit, publish"><li class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.3 1 2.1h5c0-.8.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><span class="fl">Story</span></li><li class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/><path d="M14 6l3 3"/></svg></span><span class="fl">Script</span></li><li class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/></svg></span><span class="fl">Visuals</span></li><li class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><span class="fl">Voices</span></li><li class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.5L20 18M8.5 16.5L20 6"/></svg></span><span class="fl">Edit</span></li><li class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M6 10l6-6 6 6M4 20h16"/></svg></span><span class="fl">Publish</span></li></ol>
+    <ul class="cb-figs"><li><b data-count="75" data-suffix="+">75+</b>videos</li><li><b data-count="3">3</b>channels</li></ul>
+    <span class="cb-go">Watch the work &rarr;</span>
+  </a>
+  <a class="cs" href="#play" data-reveal style="--c:var(--mint)">
+    <span class="cb-n">Case study 3</span>
+    <h2>Live learning products</h2>
+    <ol class="dg-flow" aria-label="Product pipeline: design, build with AI, AI QA, testers, live on Google Play"><li class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/><path d="M14 6l3 3"/></svg></span><span class="fl">Design</span></li><li class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span><span class="fl">Build with AI</span></li><li class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="13" rx="5"/><path d="M12 7V4M9 4l1.5 2M15 4l-1.5 2M3 11h4M17 11h4M3 17h4M17 17h4"/></svg></span><span class="fl">AI QA tester</span></li><li class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="7" r="2.5"/><path d="M17 12.5c3 0 5 1.6 5 4.5"/></svg></span><span class="fl">Real testers</span></li><li class="fn "><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 9v6l4.5-3z"/></svg></span><span class="fl">Live on Play</span></li></ol>
+    <ul class="cb-figs"><li><b>Teacher</b>Approved</li><li><b data-count="100" data-suffix="+">100+</b>installs</li></ul>
+    <span class="cb-go">Play them now &rarr;</span>
+  </a>
+</section>
+
+<!-- ===== PLAY ===== -->
+<section class="band band-play" id="play">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="kicker">Play it now · live learning products</p>
+      <h2>Games kids actually <em>ask</em> to play.</h2>
+      <p class="lede">Designed, built, tested and shipped, from first sketch to the Play Store.</p>
+    </div>
+    <div class="tiles">
+      <a class="tile tilt" href="https://stackadoo.com" target="_blank" rel="noopener" data-reveal style="--c:var(--sun)">
+        <img src="assets/studio/stackadoo-poster.webp" alt="" loading="lazy">
+        <span class="tile-chip">Play now</span>
+        <span class="tile-t"><b>Stackadoo</b>K&ndash;5 math and reading world</span>
+      </a>
+      <a class="tile tilt" href="https://robotics-mission-lab-amy.luvbuniz.chatgpt.site/" target="_blank" rel="noopener" data-reveal style="--c:var(--mint)">
+        <img src="assets/shipped/robot-mission-lab.jpg" alt="" loading="lazy">
+        <span class="tile-chip">Try it</span>
+        <span class="tile-t"><b>Robot Mission Lab</b>Robotics course, grades 6&ndash;8</span>
+      </a>
+      <a class="tile tile-soon tilt" href="#stackapets" data-reveal style="--c:var(--pink)">
+        <span class="tile-egg" aria-hidden="true"></span>
+        <span class="tile-chip">Coming soon</span>
+        <span class="tile-t"><b>Stackapets</b>Design a pet, grow it with math</span>
+      </a>
+    </div>
+
+
+    <article class="stack" data-reveal>
+      <div class="stack-media tilt">
+        <video class="stack-video" src="assets/studio/stackadoo-loop.mp4" poster="assets/studio/stackadoo-poster.webp" muted loop playsinline preload="none" aria-label="Stackadoo trailer clip"></video>
+        <img class="hero-pop p1" src="assets/studio/hero-fox.webp" alt="" loading="lazy">
+        <img class="hero-pop p2" src="assets/studio/hero-dragon.webp" alt="" loading="lazy">
+        <img class="hero-pop p3" src="assets/studio/hero-unicorn.webp" alt="" loading="lazy">
+      </div>
+      <div class="stack-copy">
+        <p class="tag tag-sun">Live on web and Android</p>
+        <h3>Stackadoo</h3>
+        <p class="big">Big adventures. Growing minds.</p>
+        <p>A K–5 math and reading world. Kids solve a question, earn blocks and heroes, and build something that's theirs in Math Meadow and Reading Town. No ads, no chat, and no data collected from children.</p>
+        <ul class="facts">
+          <li><b>Teacher Approved</b> on Google Play</li>
+          <li><b>100+</b> installs on Google Play</li>
+          <li><b>July 2026</b> closed testing, <b>Nov 2026</b> public launch</li>
+          <li><b>Rebuilt in Unity</b> with AI coding agents and an AI QA tester</li>
+          <li>A built-in <b>math movie theater</b> plays my Stackadoo cartoon shorts as a reward</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-sun magnetic" href="https://stackadoo.com" target="_blank" rel="noopener">Play free at stackadoo.com</a>
+          <a class="btn btn-ghost magnetic" href="https://play.google.com/store/apps/details?id=com.stackadoo.twa" target="_blank" rel="noopener">Get it on Google Play</a>
+        </div>
+      </div>
+    </article>
+
+    <article id="stackapets" class="pets" data-reveal>
+      <div class="pets-copy">
+        <p class="tag tag-pink">Coming soon</p>
+        <h3>Stackapets</h3>
+        <p>My next game. Kids design their own pet, and every math problem they solve helps it grow. Try it: tap the egg to mix a pet.</p>
+        <a class="btn btn-pink magnetic" href="https://stackapets.com" target="_blank" rel="noopener">stackapets.com</a>
+      </div>
+      <button class="egg-stage" id="egg" aria-label="Tap to mix a new pet">
+        <svg class="pet" viewBox="0 0 200 200" aria-hidden="true">
+          <g class="pet-ears">
+            <path class="ear l" d="M58 74 L46 26 L86 58 Z"/>
+            <path class="ear r" d="M142 74 L154 26 L114 58 Z"/>
+          </g>
+          <ellipse class="pet-body" cx="100" cy="112" rx="64" ry="58"/>
+          <ellipse class="pet-belly" cx="100" cy="132" rx="34" ry="26"/>
+          <g class="pet-face">
+            <circle class="eye" cx="78" cy="102" r="8"/><circle class="eye" cx="122" cy="102" r="8"/>
+            <circle class="glint" cx="81" cy="99" r="2.6"/><circle class="glint" cx="125" cy="99" r="2.6"/>
+            <path class="mouth" d="M90 120 Q100 130 110 120"/>
+            <circle class="cheek" cx="64" cy="118" r="7"/><circle class="cheek" cx="136" cy="118" r="7"/>
+          </g>
+        </svg>
+        <svg class="egg-shell" viewBox="0 0 200 200" aria-hidden="true">
+          <path class="egg-top" d="M100 22 C58 22 40 84 40 112 L58 104 L74 116 L90 102 L106 116 L122 102 L138 116 L160 106 C160 84 142 22 100 22 Z"/>
+          <path class="egg-bot" d="M40 112 C40 156 66 182 100 182 C134 182 160 156 160 106 L138 116 L122 102 L106 116 L90 102 L74 116 L58 104 Z"/>
+          <circle class="spot1" cx="80" cy="60" r="9"/><circle class="spot1" cx="122" cy="76" r="6"/><circle class="spot1" cx="104" cy="150" r="8"/>
+        </svg>
+        <span class="egg-hint" id="egg-hint">Tap to hatch</span>
+      </button>
+    </article>
+
+
+    <article class="course" data-reveal>
+      <a class="course-media tilt" href="https://robotics-mission-lab-amy.luvbuniz.chatgpt.site/" target="_blank" rel="noopener" aria-label="Open Robot Mission Lab">
+        <img src="assets/shipped/robot-mission-lab.jpg" alt="Robot Mission Lab course screen" loading="lazy">
+      </a>
+      <div class="course-copy">
+        <p class="tag tag-mint">Interactive course · grades 6–8</p>
+        <h3>Robot Mission Lab</h3>
+        <p class="big">Build it. Code it. Make it yours.</p>
+        <p>Eight robotics missions with 56 interactive slides, a playable robot simulator, narrated lessons, printable class packets and a teacher guide. Five final builds let students test and improve their own designs.</p>
+        <div class="btn-row">
+          <a class="btn btn-mint magnetic" href="https://robotics-mission-lab-amy.luvbuniz.chatgpt.site/" target="_blank" rel="noopener">Explore the course</a>
+          <a class="btn btn-ghost magnetic" href="https://luvbuniz.github.io/robotics/" target="_blank" rel="noopener">Build Your First Robot</a>
+        </div>
+      </div>
+    </article>
+
+    <div class="classroom" data-reveal>
+      <div class="class-stat"><b>78</b><span>weeks of K–8 curriculum across three programs</span></div>
+      <div class="class-stat"><b>40+</b><span>lesson decks built with GenAI</span></div>
+      <ul class="class-links">
+        <li><a href="https://luvbuniz.github.io/literature-curriculum/" target="_blank" rel="noopener"><b>Literature curriculum</b><span>Focus texts, lessons and activities ↗</span></a></li>
+        <li><a href="https://luvbuniz.github.io/amy-portfolio/Literature_Showdown_Trivia.html" target="_blank" rel="noopener"><b>Literature Showdown</b><span>Buzzer-style team trivia for the classroom ↗</span></a></li>
+        <li><a href="https://luvbuniz.github.io/earth/" target="_blank" rel="noopener"><b>Explore Earth in 3D</b><span>Geography that feels like space flight ↗</span></a></li>
+      </ul>
+    </div>
+
+    <h4 class="row-h">From the lab <span>smaller builds and experiments</span></h4>
+    <div class="lab">
+      <a class="lab-card tilt" href="workflows/kids-voice-games.html" data-reveal>
+        <img src="workflows/img/moon-eye-night.jpg" alt="" loading="lazy">
+        <span><small>Voice games</small><b>Moon Eye + SkyWheels</b>Kids described their games out loud, and AI built them.</span>
+      </a>
+      <a class="lab-card tilt" href="https://jack-hawthorne-game.vercel.app/" target="_blank" rel="noopener" data-reveal>
+        <img src="assets/shipped/jack-hawthorne.jpg" alt="" loading="lazy">
+        <span><small>Victorian history</small><b>Jack Hawthorne's Empire Explorer</b>Step into 1851 London. Every choice changes the story.</span>
+      </a>
+      <a class="lab-card tilt" href="downloads/cinematic-iphone-photography-deck.pdf" target="_blank" rel="noopener" data-reveal>
+        <img src="assets/shipped/cinematic/slide-01.jpg" alt="" loading="lazy">
+        <span><small>Lesson deck · grades 8–12</small><b>Cinematic iPhone Photography</b>A 20-slide visual course deck.</span>
+      </a>
+    </div>
+    <p class="more-link"><a href="https://luvbuniz.github.io/amy-portfolio/">See the full EdTech portfolio →</a></p>
+  </div>
 </section>
 
 <!-- ===== WATCH ===== -->
 <section class="band band-watch" id="watch">
   <div class="wrap">
     <div class="sec-head" data-reveal>
-      <p class="kicker">01 · End-to-end AI video</p>
+      <p class="kicker">Watch · end-to-end AI video</p>
       <h2>Concept to publish. <em>All of it.</em></h2>
       <p class="lede">I write the scripts, generate the visuals, cast the voices, cut the edit and post it. Three channels, three very different audiences.</p>
     </div>
@@ -210,123 +364,11 @@
   </div>
 </section>
 
-<!-- ===== PLAY ===== -->
-<section class="band band-play" id="play">
-  <div class="wrap">
-    <div class="sec-head" data-reveal>
-      <p class="kicker">02 · Live learning products</p>
-      <h2>Games kids actually <em>ask</em> to play.</h2>
-      <p class="lede">Designed, built, tested and shipped, from first sketch to the Play Store.</p>
-    </div>
-
-    <article class="stack" data-reveal>
-      <div class="stack-media tilt">
-        <video class="stack-video" src="assets/studio/stackadoo-loop.mp4" poster="assets/studio/stackadoo-poster.webp" muted loop playsinline preload="none" aria-label="Stackadoo trailer clip"></video>
-        <img class="hero-pop p1" src="assets/studio/hero-fox.webp" alt="" loading="lazy">
-        <img class="hero-pop p2" src="assets/studio/hero-dragon.webp" alt="" loading="lazy">
-        <img class="hero-pop p3" src="assets/studio/hero-unicorn.webp" alt="" loading="lazy">
-      </div>
-      <div class="stack-copy">
-        <p class="tag tag-sun">Live on web and Android</p>
-        <h3>Stackadoo</h3>
-        <p class="big">Big adventures. Growing minds.</p>
-        <p>A K–5 math and reading world. Kids solve a question, earn blocks and heroes, and build something that's theirs in Math Meadow and Reading Town. No ads, no chat, and no data collected from children.</p>
-        <ul class="facts">
-          <li><b>Teacher Approved</b> on Google Play</li>
-          <li><b>100+</b> installs on Google Play</li>
-          <li><b>July 2026</b> closed testing, <b>Nov 2026</b> public launch</li>
-          <li><b>Rebuilt in Unity</b> with AI coding agents and an AI QA tester</li>
-          <li>A built-in <b>math movie theater</b> plays my Stackadoo cartoon shorts as a reward</li>
-        </ul>
-        <div class="btn-row">
-          <a class="btn btn-sun magnetic" href="https://stackadoo.com" target="_blank" rel="noopener">Play free at stackadoo.com</a>
-          <a class="btn btn-ghost magnetic" href="https://play.google.com/store/apps/details?id=com.stackadoo.twa" target="_blank" rel="noopener">Get it on Google Play</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="pets" data-reveal>
-      <div class="pets-copy">
-        <p class="tag tag-pink">Coming soon</p>
-        <h3>Stackapets</h3>
-        <p>My next game. Kids design their own pet, and every math problem they solve helps it grow. Try it: tap the egg to mix a pet.</p>
-        <a class="btn btn-pink magnetic" href="https://stackapets.com" target="_blank" rel="noopener">stackapets.com</a>
-      </div>
-      <button class="egg-stage" id="egg" aria-label="Tap to mix a new pet">
-        <svg class="pet" viewBox="0 0 200 200" aria-hidden="true">
-          <g class="pet-ears">
-            <path class="ear l" d="M58 74 L46 26 L86 58 Z"/>
-            <path class="ear r" d="M142 74 L154 26 L114 58 Z"/>
-          </g>
-          <ellipse class="pet-body" cx="100" cy="112" rx="64" ry="58"/>
-          <ellipse class="pet-belly" cx="100" cy="132" rx="34" ry="26"/>
-          <g class="pet-face">
-            <circle class="eye" cx="78" cy="102" r="8"/><circle class="eye" cx="122" cy="102" r="8"/>
-            <circle class="glint" cx="81" cy="99" r="2.6"/><circle class="glint" cx="125" cy="99" r="2.6"/>
-            <path class="mouth" d="M90 120 Q100 130 110 120"/>
-            <circle class="cheek" cx="64" cy="118" r="7"/><circle class="cheek" cx="136" cy="118" r="7"/>
-          </g>
-        </svg>
-        <svg class="egg-shell" viewBox="0 0 200 200" aria-hidden="true">
-          <path class="egg-top" d="M100 22 C58 22 40 84 40 112 L58 104 L74 116 L90 102 L106 116 L122 102 L138 116 L160 106 C160 84 142 22 100 22 Z"/>
-          <path class="egg-bot" d="M40 112 C40 156 66 182 100 182 C134 182 160 156 160 106 L138 116 L122 102 L106 116 L90 102 L74 116 L58 104 Z"/>
-          <circle class="spot1" cx="80" cy="60" r="9"/><circle class="spot1" cx="122" cy="76" r="6"/><circle class="spot1" cx="104" cy="150" r="8"/>
-        </svg>
-        <span class="egg-hint" id="egg-hint">Tap to hatch</span>
-      </button>
-    </article>
-
-
-    <article class="course" data-reveal>
-      <a class="course-media tilt" href="https://robotics-mission-lab-amy.luvbuniz.chatgpt.site/" target="_blank" rel="noopener" aria-label="Open Robot Mission Lab">
-        <img src="assets/shipped/robot-mission-lab.jpg" alt="Robot Mission Lab course screen" loading="lazy">
-      </a>
-      <div class="course-copy">
-        <p class="tag tag-mint">Interactive course · grades 6–8</p>
-        <h3>Robot Mission Lab</h3>
-        <p class="big">Build it. Code it. Make it yours.</p>
-        <p>Eight robotics missions with 56 interactive slides, a playable robot simulator, narrated lessons, printable class packets and a teacher guide. Five final builds let students test and improve their own designs.</p>
-        <div class="btn-row">
-          <a class="btn btn-mint magnetic" href="https://robotics-mission-lab-amy.luvbuniz.chatgpt.site/" target="_blank" rel="noopener">Explore the course</a>
-          <a class="btn btn-ghost magnetic" href="https://luvbuniz.github.io/robotics/" target="_blank" rel="noopener">Build Your First Robot</a>
-        </div>
-      </div>
-    </article>
-
-    <div class="classroom" data-reveal>
-      <div class="class-stat"><b>78</b><span>weeks of K–8 curriculum across three programs</span></div>
-      <div class="class-stat"><b>40+</b><span>lesson decks built with GenAI</span></div>
-      <ul class="class-links">
-        <li><a href="https://luvbuniz.github.io/literature-curriculum/" target="_blank" rel="noopener"><b>Literature curriculum</b><span>Focus texts, lessons and activities ↗</span></a></li>
-        <li><a href="https://luvbuniz.github.io/amy-portfolio/Literature_Showdown_Trivia.html" target="_blank" rel="noopener"><b>Literature Showdown</b><span>Buzzer-style team trivia for the classroom ↗</span></a></li>
-        <li><a href="https://luvbuniz.github.io/earth/" target="_blank" rel="noopener"><b>Explore Earth in 3D</b><span>Geography that feels like space flight ↗</span></a></li>
-      </ul>
-    </div>
-
-    <h4 class="row-h">From the lab <span>smaller builds and experiments</span></h4>
-    <div class="lab">
-      <a class="lab-card tilt" href="workflows/kids-voice-games.html" data-reveal>
-        <img src="workflows/img/moon-eye-night.jpg" alt="" loading="lazy">
-        <span><small>Voice games</small><b>Moon Eye + SkyWheels</b>Kids described their games out loud, and AI built them.</span>
-      </a>
-      <a class="lab-card tilt" href="https://jack-hawthorne-game.vercel.app/" target="_blank" rel="noopener" data-reveal>
-        <img src="assets/shipped/jack-hawthorne.jpg" alt="" loading="lazy">
-        <span><small>Victorian history</small><b>Jack Hawthorne's Empire Explorer</b>Step into 1851 London. Every choice changes the story.</span>
-      </a>
-      <a class="lab-card tilt" href="downloads/cinematic-iphone-photography-deck.pdf" target="_blank" rel="noopener" data-reveal>
-        <img src="assets/shipped/cinematic/slide-01.jpg" alt="" loading="lazy">
-        <span><small>Lesson deck · grades 8–12</small><b>Cinematic iPhone Photography</b>A 20-slide visual course deck.</span>
-      </a>
-    </div>
-    <p class="more-link"><a href="https://luvbuniz.github.io/amy-portfolio/">See the full EdTech portfolio →</a></p>
-  </div>
-</section>
-
 <!-- ===== AI WORKFLOWS ===== -->
 <section class="band band-ai" id="casefiles">
   <div class="wrap">
     <div class="sec-head" data-reveal>
-      <p class="kicker">03 · Agentic workflows &amp; AI enablement</p>
+      <p class="kicker">How I work · agentic workflows &amp; AI enablement</p>
       <h2>The right model <em>for the job.</em></h2>
       <p class="lede">I run Claude, Gemini, ChatGPT, Grok and Dot side by side, plus a crew of named agents, each with one job. AI does the heavy lifting. I make the call. Pick a job to see how it gets routed.</p>
     </div>
@@ -343,6 +385,8 @@
     </div>
 
 
+    <details class="more">
+      <summary>Meet the whole crew</summary>
     <div class="crew-head" data-reveal>
       <h3>Meet the crew</h3>
       <p>Riley, my Grok Bot hub, runs a team of specialists. Each one has one lane and clear rules, reports back to Riley, and sends me only what needs a decision. Claude, Codex and Gemini work alongside them.</p>
@@ -363,6 +407,10 @@
     </ul>
     <p class="crew-note" data-reveal>Plus a Notion second brain backed up to GitHub, a shared reminders hub every agent files into, and a monthly review where each bot is kept, trimmed, merged or retired.</p>
 
+    </details>
+
+    <details class="more">
+      <summary>Read the case studies (9)</summary>
     <div class="cases">
       <a class="case tilt" href="workflows/ai-agent-team.html" data-reveal>
         <p class="tag tag-mint">Agent team</p>
@@ -420,6 +468,8 @@
       </a>
     </div>
 
+    </details>
+
     <div class="try" data-reveal>
       <p><b>Try them live.</b> Talk to a voice agent, quiz Pip, or run the Play testing checklist.</p>
       <div class="btn-row">
@@ -436,7 +486,7 @@
 <section class="band band-services" id="specialties">
   <div class="wrap">
     <div class="sec-head" data-reveal>
-      <p class="kicker">04 · What I can make for you</p>
+      <p class="kicker">What I can make for you</p>
       <h2>Websites, videos, games, <em>or anything.</em></h2>
       <p class="lede">If it can be designed, written, animated or automated, I can probably build it, and I'll tell you honestly if I can't.</p>
     </div>
@@ -459,7 +509,7 @@
       </article>
       <article class="svc tilt" data-reveal>
         <span class="svc-n">04</span>
-        <h3>Learning games &amp; courses</h3>
+        <h3>Learning design, games &amp; courses</h3>
         <p>UDL-aligned games, e-learning in Articulate 360, and full curricula with decks to match.</p>
       </article>
       <article class="svc tilt" data-reveal>
@@ -475,7 +525,7 @@
 <section class="band band-about" id="about">
   <div class="wrap about">
     <div class="about-q" data-reveal>
-      <p class="kicker">05 · About</p>
+      <p class="kicker">About</p>
       <blockquote>“I'm not a software engineer. I'm the <em>orchestrator.</em>”</blockquote>
     </div>
     <div class="about-copy" data-reveal>
@@ -499,6 +549,23 @@
       <a class="btn btn-tang btn-lg magnetic" href="mailto:amy@amysullivan.net?subject=Project%20idea">amy@amysullivan.net</a>
       <a class="btn btn-ghost btn-lg magnetic" href="https://bunillc.com/#booking-calendar" target="_blank" rel="noopener">Book a call</a>
     </div>
+    <form class="cform" id="cform" data-reveal novalidate>
+      <div class="cform-row">
+        <label>Your name<input name="name" type="text" autocomplete="name" required></label>
+        <label>What do you need?
+          <select name="kind">
+            <option>A website</option>
+            <option>An AI workflow</option>
+            <option>Video or animation</option>
+            <option>Learning design or a course</option>
+            <option>Something else</option>
+          </select>
+        </label>
+      </div>
+      <label>Tell me about it<textarea name="msg" rows="4" required placeholder="What you're making, who it's for, and when you'd like it."></textarea></label>
+      <button class="btn btn-tang magnetic" type="submit">Write the email</button>
+      <p class="cform-note">This opens your email app with your note filled in. Nothing is sent until you press send.</p>
+    </form>
     <p class="contact-links" data-reveal>
       <a href="https://www.linkedin.com/in/amy-sullivan-320865141/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://www.youtube.com/@EmergentContent" target="_blank" rel="noopener">YouTube</a>
