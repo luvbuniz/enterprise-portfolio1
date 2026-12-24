@@ -309,4 +309,4 @@ button{font:inherit;cursor:pointer}
 .now-live{display:inline-flex;align-items:center;gap:.1rem;margin-bottom:1.1rem;padding:.3rem .9rem .3rem .3rem;border-radius:980px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#fff;font-size:.88rem;font-weight:600;text-decoration:none;backdrop-filter:blur(10px)}
 .now-live:hover,.now-live:focus-visible{background:rgba(255,255,255,.16)}
 .now-live .new-tag{font-size:.72rem;text-transform:uppercase}
-#pets-h{scroll-margin-top:120px}
+#pets{scroll-margin-top:90px}
