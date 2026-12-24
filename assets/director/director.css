@@ -303,3 +303,10 @@ button{font:inherit;cursor:pointer}
 .orbit line.hot{stroke-dasharray:3 5;animation:flow 1.2s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-16}}
 @media (prefers-reduced-motion:reduce){.orbit line.hot{animation:none;stroke-dasharray:none}}
+.new-tag{display:inline-block;margin-right:.5rem;padding:.2rem .6rem;border-radius:980px;background:var(--gold);color:#1a1300;font-weight:700;letter-spacing:.06em;animation:newpulse 2.4s ease-in-out infinite}
+@keyframes newpulse{0%,100%{box-shadow:0 0 0 0 rgba(255,207,107,.55)}50%{box-shadow:0 0 0 8px rgba(255,207,107,0)}}
+@media (prefers-reduced-motion:reduce){.new-tag{animation:none}}
+.now-live{display:inline-flex;align-items:center;gap:.1rem;margin-bottom:1.1rem;padding:.3rem .9rem .3rem .3rem;border-radius:980px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#fff;font-size:.88rem;font-weight:600;text-decoration:none;backdrop-filter:blur(10px)}
+.now-live:hover,.now-live:focus-visible{background:rgba(255,255,255,.16)}
+.now-live .new-tag{font-size:.72rem;text-transform:uppercase}
+#pets-h{scroll-margin-top:120px}
