@@ -188,6 +188,13 @@ figure.hero-img{margin:0 auto}
 .card p:not(.t-k){color:var(--ink2);font-size:.95rem;margin-top:.5rem;flex:1}
 .card .more{font-size:.95rem;margin-top:1rem}
 .card-text{justify-content:flex-start;padding-top:1.6rem}
+.card img.img-left{object-position:left center}
+.card-stat{aspect-ratio:4/3;border-radius:14px;margin-bottom:1.1rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35rem;background:linear-gradient(160deg,#fff,#e8e8ed);color:var(--ink);text-align:center;text-decoration:none}
+.card-stat b{font-size:clamp(2.4rem,4vw,3.4rem);font-weight:700;letter-spacing:-.03em;line-height:1}
+.card-stat span{font-size:.9rem;color:var(--ink2)}
+.card-stat-blue{background:linear-gradient(160deg,#2997ff,#0066cc);color:#fff}
+.card-stat-blue span{color:rgba(255,255,255,.85)}
+.card-stat-blue b{font-size:clamp(1.9rem,3vw,2.6rem)}
 .sub-head{max-width:680px;margin:clamp(4rem,8vw,6rem) auto 2rem;text-align:center}
 .sub-head h3{font-size:clamp(1.8rem,4vw,2.6rem)}
 .sub-head p{color:var(--ink2);margin-top:.7rem;font-size:1.1rem}
@@ -239,3 +246,6 @@ figure.hero-img{margin:0 auto}
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
+
+.card-earth{background:radial-gradient(120% 90% at 50% 120%,#0b1d3a,#02060f 70%);position:relative;overflow:hidden}
+.card-earth i{width:58%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 30%,#9fd3ff 0,#2f7fd6 22%,#1d5a3a 38%,#2f7fd6 52%,#0d2f66 72%,#020814 100%);box-shadow:0 0 40px rgba(80,160,255,.45),inset -18px -14px 30px rgba(0,0,0,.6)}
