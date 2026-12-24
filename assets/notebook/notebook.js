@@ -151,7 +151,12 @@
       stage.classList.remove("is-game");
       playBtn.focus();
     });
+    var live = document.createElement("p");
+    live.className = "stage-live";
+    live.textContent = "Stackadoo, live from stackadoo.com";
+    back.addEventListener("click", function () { live.remove(); });
     stage.classList.add("is-game");
+    stage.appendChild(live);
     stage.appendChild(f);
     stage.appendChild(back);
     f.focus();
