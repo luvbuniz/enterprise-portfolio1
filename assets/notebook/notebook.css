@@ -208,7 +208,7 @@ b{font-weight:700}
 .screen-play span{margin-left:4px}
 .screen-tag{position:absolute;left:.6rem;bottom:.6rem;margin:0;font-size:.72rem;font-weight:700;color:#fff;background:rgba(0,0,0,.55);padding:.2rem .5rem;border-radius:6px}
 .screen.is-on .screen-play,.screen.is-on .screen-tag,.screen.is-on .flip{display:none}
-.pen-shows{position:absolute;right:clamp(1rem,6vw,5rem);top:clamp(3rem,7vw,6rem);transform:rotate(4deg)}
+.pen-shows{position:absolute;right:clamp(2rem,8vw,7rem);top:calc(clamp(3rem,7vw,6rem) + 5.5rem);transform:rotate(4deg)}
 .pen-shows::after{content:"";display:block;width:70px;height:26px;margin:.1rem 0 0 2.2rem;border-left:2.5px solid var(--pen);border-bottom:2.5px solid var(--pen);border-radius:0 0 0 30px}
 
 /* ---------- 04 learning ---------- */

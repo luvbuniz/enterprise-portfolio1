@@ -199,6 +199,7 @@
     f.title = sc.getAttribute("data-title") || "Video";
     f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     f.setAttribute("allowfullscreen", "");
+    f.referrerPolicy = "strict-origin-when-cross-origin";
     sc.appendChild(f);
     sc.classList.add("is-on");
   }
