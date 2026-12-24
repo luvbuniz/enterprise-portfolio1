@@ -79,9 +79,9 @@ em{font-style:normal;color:var(--accent)}
 .eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-weight:700;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cream-2);margin:0 0 1.4rem;padding:.45rem .9rem;border:1px solid var(--line);border-radius:999px;background:rgba(255,246,234,.04)}
 .dot{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 var(--mint);animation:pulse 2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(62,230,176,.6)}100%{box-shadow:0 0 0 14px rgba(62,230,176,0)}}
-.hero-h{font-size:clamp(2.6rem,6.6vw,5.6rem);font-weight:900;letter-spacing:-.03em}
+.hero-h{font-size:clamp(2.4rem,5.2vw,4.6rem);font-weight:900;letter-spacing:-.03em}
 .rotator{display:grid;margin-top:.1em}
-.rot-word{grid-area:1/1;opacity:0;transform:translateY(.55em) rotate(3deg);transition:opacity .5s var(--ease),transform .6s var(--ease);color:var(--tang)}
+.rot-word{grid-area:1/1;white-space:nowrap;opacity:0;transform:translateY(.55em) rotate(3deg);transition:opacity .5s var(--ease),transform .6s var(--ease);color:var(--tang)}
 .rot-word[data-c="sun"]{color:var(--sun)}.rot-word[data-c="mint"]{color:var(--mint)}.rot-word[data-c="sky"]{color:var(--sky)}.rot-word[data-c="pink"]{color:var(--pink)}
 .rot-word.is-on{opacity:1;transform:none}
 .rot-word.is-out{opacity:0;transform:translateY(-.55em) rotate(-3deg)}
@@ -428,10 +428,10 @@ em{font-style:normal;color:var(--accent)}
 .cs:hover{transform:translateY(-6px);border-color:var(--c)}
 .cb-n{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--c);font-weight:700}
 .cs h2{font-size:clamp(1.3rem,2vw,1.7rem);margin:0}
-.cb-figs{list-style:none;padding:0;margin:0;display:flex;gap:1.4rem;flex-wrap:wrap}
+.cb-figs{list-style:none;padding:0;margin:auto 0 0;display:flex;gap:1.4rem;flex-wrap:wrap}
 .cb-figs li{display:flex;flex-direction:column;font-size:.85rem;color:var(--cream-2)}
 .cb-figs b{font-family:var(--f-display);font-size:1.5rem;color:var(--c);line-height:1.1}
-.cb-go{margin-top:auto;font-weight:700;color:var(--c)}
+.cb-go{margin-top:.2rem;font-weight:700;color:var(--c)}
 .fi{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:14px;background:color-mix(in srgb,var(--c) 18%,transparent);border:1.5px solid color-mix(in srgb,var(--c) 55%,transparent)}
 .fi svg{width:22px;height:22px;fill:none;stroke:var(--c);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .fl{font-size:.82rem;font-weight:700;color:var(--cream)}
