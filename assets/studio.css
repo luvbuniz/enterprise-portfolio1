@@ -566,3 +566,7 @@ details.more [data-reveal]{opacity:1;transform:none}
   .billboard{background:radial-gradient(ellipse at 20% 60%,#2a1a12,#000 70%)}
 }
 .nf.short img{transform:scale(1.22)}
+.nf-row{scroll-margin-top:72px}
+.row-cards .row-track{counter-reset:nfc}
+.nf-card{counter-increment:nfc}
+.nf-card::before{content:counter(nfc);position:absolute;top:-.6rem;right:.9rem;font-family:var(--f-display);font-weight:900;font-size:clamp(4.5rem,7vw,7rem);line-height:1;color:transparent;-webkit-text-stroke:2px var(--c);opacity:.55}
