@@ -206,7 +206,7 @@ button{font:inherit;cursor:pointer}
 .film:hover .pic img{transform:scale(1.04)}
 .film .pic img.left{object-position:left center}
 .film .body{padding:1.1rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
-.film .t-k{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);font-weight:600}
+.film .t-k{flex:0 0 auto!important;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);font-weight:600}
 .film h3{margin-top:.35rem;font-size:1.3rem;letter-spacing:-.02em;line-height:1.15}
 .film p{margin-top:.4rem;color:var(--ink2);font-size:.95rem;flex:1}
 .film .go{margin-top:.9rem;font-weight:600;font-size:.95rem}
@@ -271,7 +271,8 @@ button{font:inherit;cursor:pointer}
   .files ul{grid-template-columns:minmax(0,1fr)}
   .wall{inset:-20% -80%;gap:12px}
   .wall-row{gap:12px}
-  .wall-row a{width:46vw;border-radius:12px}
+  .wall{inset:-10% -90%}
+  .wall-row a{width:66vw;border-radius:12px}
   .billing{letter-spacing:.14em;font-size:.66rem}
   .filters{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin:-1rem -1.25rem 2rem;padding:0 1.25rem .3rem;scrollbar-width:none}
   .filters::-webkit-scrollbar{display:none}
