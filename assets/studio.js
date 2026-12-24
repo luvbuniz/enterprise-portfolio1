@@ -182,6 +182,19 @@
     jobBtns.forEach(function(x){var on=x===b;x.classList.toggle('is-on',on);x.setAttribute('aria-selected',on)}); renderJob(+b.dataset.job);
   })});
   if(lane) renderJob(0);
+
+  /* billboard */
+  $$('.bb-bg img').forEach(function(im){im.addEventListener('error',function(){var f=im.dataset.fallback;if(f&&im.src!==f)im.src=f})});
+  $$('[data-play]').forEach(function(b){b.addEventListener('click',function(){openModal(b.dataset.play,b.dataset.title,false)})});
+
+  /* rows: arrow scrolling */
+  $$('.row-wrap').forEach(function(w){
+    var tr=w.querySelector('.row-track'),pv=w.querySelector('.row-btn.prev'),nx=w.querySelector('.row-btn.next');
+    function upd(){pv.hidden=tr.scrollLeft<8;nx.hidden=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-8}
+    pv.addEventListener('click',function(){tr.scrollBy({left:-tr.clientWidth*.85,behavior:reduce?'auto':'smooth'})});
+    nx.addEventListener('click',function(){tr.scrollBy({left:tr.clientWidth*.85,behavior:reduce?'auto':'smooth'})});
+    tr.addEventListener('scroll',upd,{passive:true}); addEventListener('resize',upd); upd();
+  });
   /* hero reel: crossfade stills from the three shows */
   $$('.reel img').forEach(function(im){im.addEventListener('error',function(){var f=im.dataset.fallback;if(f&&im.src!==f)im.src=f})});
   var slides=$$('.reel-slide'), rl=document.querySelector('#reel-label b'), ri=0;
