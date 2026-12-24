@@ -157,7 +157,7 @@ figure.hero-img{margin:0 auto}
 @media (max-width:900px){
   .feature{grid-template-columns:minmax(0,1fr)}
   .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .shelf ul{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.9rem;margin:0 -1.25rem;padding:0 1.25rem .4rem;scrollbar-width:none}
+  .shelf ul{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.9rem;margin:0 -1.25rem;padding:0 1.25rem .4rem;scroll-padding-inline:1.25rem;scrollbar-width:none}
   .shelf ul::-webkit-scrollbar{display:none}
   .shelf li{flex:0 0 42%;scroll-snap-align:start;text-align:left}
 }
@@ -231,7 +231,7 @@ figure.hero-img{margin:0 auto}
 @media (max-width:900px){
   .cards,.cards-4{grid-template-columns:repeat(2,minmax(0,1fr))}
   .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .row-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -1.25rem;padding:0 1.25rem .4rem;scrollbar-width:none}
+  .row-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -1.25rem;padding:0 1.25rem .4rem;scroll-padding-inline:1.25rem;scrollbar-width:none}
   .row-track::-webkit-scrollbar{display:none}
   .row-track li{flex:0 0 44%;scroll-snap-align:start}
 }
