@@ -247,12 +247,12 @@ b{font-weight:700}
 
 /* ---------- responsive ---------- */
 @media (max-width:980px){
-  .hero{grid-template-columns:1fr}
+  .hero{grid-template-columns:minmax(0,1fr)}
   .case{grid-template-columns:1fr}
   .device{position:static}
-  .game,.game-pets{grid-template-columns:1fr}
+  .game,.game-pets{grid-template-columns:minmax(0,1fr)}
   .game-pets .pets-art{order:0}
-  .learn{grid-template-columns:1fr}
+  .learn{grid-template-columns:minmax(0,1fr)}
   .learn-art{position:static}
   .pen-shows{display:none}
 }
@@ -267,7 +267,7 @@ b{font-weight:700}
   .f1{flex-basis:78%}
   .frame img,.f2 img{aspect-ratio:16/10}
   .pen-1{right:.3rem;bottom:3.2rem;font-size:1.1rem}
-  .reel{grid-template-columns:1fr}
+  .reel{grid-template-columns:minmax(0,1fr)}
   .sim-real{grid-template-columns:1fr}
   .stats{grid-template-columns:1fr 1fr 1fr}
   .stats b{font-size:1.35rem}
@@ -293,3 +293,7 @@ b{font-weight:700}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .flip img{transform:none}
 }
+
+/* keep wide children (scrolling contact sheet) from widening the page */
+.hero>*,.game>*,.learn>*,.reel>*,.case>*{min-width:0}
+html,body{overflow-x:clip}
